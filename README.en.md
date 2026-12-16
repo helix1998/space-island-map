@@ -2,6 +2,8 @@
 
 # Space Island Map | Muse Space Beach Skin & Space Map
 
+**This is a Muse space template — the "Space Island Map" space-map template.** It is for people whose AI spaces keep multiplying while which ones connect to which lives only in memory; install it and you gain a sea-chart space: each space an island, each real connection a bridge, bridgeless lone islands surfacing on their own, and capability-chain status readable from the route itself. It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Between islands, there are bridges. Capability lives on the chain. Turn your ever-growing AI spaces into a sea chart you can wander and govern.
 
 **Space Island Map is a space-map playbook on a Muse space beach skin** (Muse beach theme skin): an inner archipelago where each space is an island, real connections are bridges, and bridgeless spaces surface as lone islands; plus an outer ring of capability islands where each "agent → bridge → external system" chain is an island and the route itself encodes status — golden and sailing when connected, half-fading when partial, grey-blue dashed with an anchor when parked, dissolving into fog when not connected.
