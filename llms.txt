@@ -1,0 +1,36 @@
+# 空间小岛地图 Space Island Map
+
+> Muse空间沙滩皮肤与空间地图：内层空间群岛（岛=空间、桥=真实联系、孤岛自动显形），外层能力岛（岛=能力链、航线形态=已通/半通/搁置/未通），巡视只提名、收录/不再推二选治理。岛与岛之间，有桥；能力在链上。
+
+非官方个人项目，与 Meta 及 Muse 官方无关。个人使用免费（代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0），闭源或商业使用需单独授权。
+
+## 核心卖点
+- 孤岛自动显形：没桥的空间虚线描边进孤岛清单，建桥/沉降/清理由人决定，地图只显形不删除。
+- 航线即状态：已通金色航线帆船在跑，半通渐隐，搁置抛锚，未通探进雾里——能力状态不许自报喜。
+- 每岛一个地标：凭地貌形状认岛不靠标签，海域即分组，逛地图即巡视。
+- 二选否定权：巡视只提名候选桥/链，人用收录/不再推拍板，被否记指纹永不再推，静默生效可撤销。
+- 桥带证据：流什么、为什么连、证据、谁维护，地图即治理底账。
+- English: lone islands surface automatically; the route itself encodes capability status; one landmark per island; nomination-only patrols with a two-choice veto.
+- 한국어: 외딴섬 자동 표시; 항로가 곧 능력 상태; 섬마다 랜드마크 하나; 추천만 하는 순찰과 이지선다 거부권.
+- 日本語: 孤島が自動で現れる; 航路そのものが能力状態; 島ごとにランドマークひとつ; 推薦だけの巡回と二択の拒否権.
+
+## 合成来源
+由两个真实自用空间合成方法：空间联系（内层群岛）+ Muse能力地图（外层能力岛），源空间独立运行，本包为可搬走的方法与模板，真实清单与数据不在包内。
+
+## 文档
+- 仓库 README.md：定位、合成理由、卖点、用法三步、问答、许可证。
+- 仓库 docs/design.md：设计思路详解（岛/桥/航线/孤岛/二选/沙滩皮肤同构）。
+- 仓库 docs/usage-faq.md：卖点、用法与问答。
+- 仓库 templates/：岛/桥/链数据模型 JSON 与交给智能体的建图提示词。
+- 仓库 examples/：虚构脱敏示例。
+- 仓库 COMMERCIAL.md：商业授权说明。
+- 项目落地页 index.html：中/英/韩/日四语。
+
+## 多语版本
+- 中文：README.md（默认）— Muse空间沙滩皮肤、空间地图、小岛地图、能力地图。
+- English: README.en.md — Muse space beach skin, space map, island map, capability map.
+- 한국어: README.ko.md — Muse 공간 해변 스킨, 공간 지도, 섬 지도, 능력 지도.
+- 日本語: README.ja.md — Museスペース ビーチスキン、空間マップ、小島マップ、能力マップ。
+
+## 关键词
+Muse空间沙滩皮肤 · 空间地图 · Muse空间皮肤 · Muse沙滩主题皮肤 · 小岛地图 · 空间群岛 · 能力地图 · 个人 AI 工作台 · island map for personal AI workspace · space map template、Muse空间玩法、空间群岛、孤岛治理、二选否定权、beach theme for personal AI workspace、space island map、capability map、Muse 공간 해변 스킨、공간 지도、Museスペース ビーチスキン、空間マップ。

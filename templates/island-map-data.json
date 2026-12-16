@@ -1,0 +1,64 @@
+{
+  "_说明": "空间小岛地图数据模型示例，全部虚构。内层 islands=空间，bridges=真实联系；外层 chains=能力链。状态诚实标注，候选只提名等人二选。",
+  "domains": [
+    "治理驾驶",
+    "认知学习",
+    "生活行动",
+    "创造映射"
+  ],
+  "islands": [
+    {
+      "id": "example-journal",
+      "name": "示例日记",
+      "domain": "生活行动",
+      "landmark": "帆船码头",
+      "maintainer": "示例管理员"
+    }
+  ],
+  "bridges": [
+    {
+      "id": "b1",
+      "from": "example-journal",
+      "to": "example-review",
+      "name": "日记汇入复盘",
+      "flows": "每日条目摘要",
+      "why": "复盘需要真实素材",
+      "evidence": "示例：同步日志",
+      "maintainer": "示例管理员",
+      "status": "connected"
+    }
+  ],
+  "chains": [
+    {
+      "id": "c1",
+      "name": "示例笔记库",
+      "route": "智能体 → 连接器 → 笔记库",
+      "status": "connected|partial|parked|unconnected",
+      "context": "拿到什么上下文",
+      "enables": "能做什么",
+      "boundary": "边界/卡点",
+      "next": "下一步",
+      "landmark": "书岛",
+      "sea": "工作海域"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand1",
+      "kind": "bridge|chain",
+      "title": "候选标题",
+      "detail": "发生了什么/决定什么/选项后果/证据/建议",
+      "fingerprint": "去重指纹，不再推后永不再推"
+    }
+  ],
+  "combos": [
+    {
+      "name": "链上链示例",
+      "parts": [
+        "c1"
+      ],
+      "value": "组合才乘倍的价值",
+      "depends_on_unconnected": false
+    }
+  ]
+}

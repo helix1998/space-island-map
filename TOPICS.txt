@@ -1,0 +1,25 @@
+# GitHub Topics 建议（发布时填入仓库 About → Topics，最多 20 个）
+muse
+space-map
+island-map
+beach-theme
+personal-ai
+ai-workspace
+capability-map
+knowledge-graph
+visualization
+governance
+prompt-templates
+chinese
+agent
+second-brain
+dashboard
+ui-design
+agpl
+cc-by-nc-sa
+
+# 仓库名建议
+space-island-map
+
+# 仓库简介建议（About → Description）
+空间小岛地图：Muse空间沙滩皮肤与空间地图——内层空间群岛（桥与孤岛），外层能力岛（航线即状态），巡视只提名、二选治理。非官方个人项目。
