@@ -32,7 +32,7 @@
 
 ![能力岛主岛：船长与灯塔](assets/hero-atlas.jpg)
 
-## 卖点：有用、好玩、有价值
+## 价值：有用、好玩、有价值
 
 **有用**——空间建到几十个之后，最先失控的不是功能，是关系：谁和谁通着、哪座是孤岛、哪条能力链其实没通。这张地图把三件事变成一眼可见：孤岛自动显形、候选桥只提名等你二选、能力状态不许自报喜（搁置就画抛锚，未通就画进雾里）。
 
@@ -40,7 +40,7 @@
 
 **有价值**——桥和链都带证据字段：流什么、为什么连、证据、谁维护；拿到什么上下文、能做什么、边界/卡点、下一步。地图因此不只是好看，它是治理底账：巡视提名、你二选拍板、被否的记指纹永不再推，好原则可以跨岛迁移。
 
-**核心卖点：用 AI 不再焦虑，而是舒适**——空间越多越焦虑，往往是因为看不见全貌。把全貌画成一片从容的海，焦虑就变成逛地图。
+**核心价值：用 AI 不再焦虑，而是舒适**——空间越多越焦虑，往往是因为看不见全貌。把全貌画成一片从容的海，焦虑就变成逛地图。
 
 ## 用法三步
 
@@ -92,3 +92,7 @@ Space Island Map is a space-map playbook on a beach skin for personal AI workspa
 ---
 
 Created by Tan (@helix1998) — Space Island Map
+
+## 星标增长
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/space-island-map&type=Date)](https://star-history.com/#helix1998/space-island-map&Date)

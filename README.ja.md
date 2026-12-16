@@ -29,7 +29,7 @@
 |---|---|
 | ![空間群島](assets/screenshots/space-bridges.jpg) | ![能力の島](assets/screenshots/capability-islands.jpg) |
 
-## 売り
+## 価値
 
 - **役立つ**: 孤島が自分で現れ、候補の橋はあなたの二択を待ち、能力状態は盛れません——保留は錨で、未接続は霧で描きます。
 - **楽しい**: 管理画面のグラフではなく、歩き回れる海——島ごとに違うランドマーク、生きた航路の帆船、絞り込みで無関係な島は霧へ沈みます。
@@ -64,3 +64,7 @@
 ---
 
 Created by Tan (@helix1998) — Space Island Map
+
+## スター履歴
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/space-island-map&type=Date)](https://star-history.com/#helix1998/space-island-map&Date)
